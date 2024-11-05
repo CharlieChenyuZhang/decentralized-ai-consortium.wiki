@@ -1,4 +1,4 @@
-Privacy Study Group
+## Privacy Study Group
 
 ### Mission
 Develop protocols, standards, and best practices to ensure privacy in decentralized AI systems, enabling collaboration without compromising data security.
